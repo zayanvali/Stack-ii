@@ -4,7 +4,6 @@ class stack():
         self.n = n
     def push(self, k):
         #k = int(input("Please enter a number: "))
-        for i in range (self.n):
             if len(self.stack) < self.n:
                 self.stack.append(k)
                 print(self.stack)
@@ -20,4 +19,4 @@ n = int(input("Please enter a number: "))
 s = stack(n)
 for i in range(n):
     num = int(input("Give the number you want to push: "))
-    s.push(num)     
+    s.push(num)
